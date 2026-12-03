@@ -1,9 +1,10 @@
 # Ronys Lino Madeira
 
-**AI & Cybersecurity Engineer · Founder & CEO of [TOVSEC](https://tovsec.com)**
+**Computer & AI Engineer · Founder & CEO of [TOVSEC](https://tovsec.com)**
 
-I build AI systems, AI automation and security tooling — from detection engines and Zero Trust access control
-to cloud posture assessment and explainable machine-learning triage.
+I lead TOVSEC, an engineering company that designs AI systems, automates business processes with AI and protects
+organisations with practical cybersecurity. My own engineering work spans detection and response, Zero Trust
+identity, cloud security, DevSecOps and explainable machine learning — built to run, tested and documented.
 
 🌐 **TOVSEC — AI engineering, AI automation & cybersecurity: [tovsec.com](https://tovsec.com)**
 
